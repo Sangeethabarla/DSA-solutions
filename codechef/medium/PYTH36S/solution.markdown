@@ -1,0 +1,1 @@
+We need not to mention any data type because it automatically considers it as float , as it has the decimal values.
