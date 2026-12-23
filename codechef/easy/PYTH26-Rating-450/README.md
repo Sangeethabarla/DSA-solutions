@@ -30,12 +30,12 @@ Write a program which does the following
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T16:00:30.417Z  
+**Submitted:** 2026-12-23T16:00:39.492Z  
 
 ```py
 # Update your code below this line
 
-a = "Learning";b = "is fun!"
+a = "Learning";b = " is fun!"
 
 print(a+b)
 ```
