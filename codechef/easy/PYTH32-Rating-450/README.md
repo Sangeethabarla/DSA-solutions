@@ -21,9 +21,9 @@ Write a program which does the following
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.00 s  
+**Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T16:07:17.638Z  
+**Submitted:** 2026-12-24T14:41:52.038Z  
 
 ```py
 # Update your code below this line
