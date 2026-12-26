@@ -42,9 +42,9 @@ You are given two variables `height1` and `height2` - use relational operators t
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.01 s  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T16:40:24.959Z  
+**Submitted:** 2026-12-26T15:28:31.995Z  
 
 ```py
 # solution as follows
