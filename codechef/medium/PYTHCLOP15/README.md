@@ -20,16 +20,14 @@ Output the following:
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T15:45:56.083Z  
+**Submitted:** 2026-12-26T15:46:43.544Z  
 
 ```py
 name = 'D'
 # Update your code below this line
 
-if(name =='A' or name =='C'):
-    print("True")
-else:
-    print("False")
+print(name =='A' or name =='C')
+
 ```
 
 ---
