@@ -54,9 +54,9 @@ PASS
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.00 s  
+**Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T09:38:35.620Z  
+**Submitted:** 2026-12-31T15:15:43.026Z  
 
 ```py
 # The following helps accept multiple user input
