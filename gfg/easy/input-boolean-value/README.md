@@ -22,9 +22,9 @@ Output: 0
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.01 s  
+**Runtime:** 0.02 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-01T15:12:24.235Z  
+**Submitted:** 2027-01-02T15:48:00.378Z  
 
 ```py
 # code here
